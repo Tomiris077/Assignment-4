@@ -1,0 +1,25 @@
+{
+    "country_counts": {
+        "Germany": 1,
+        "USA": 3,
+        "Canada": 2,
+        "Australia": 2,
+        "India": 2
+    },
+    "total_countries": 5,
+    "top_3": [
+        [
+            "USA",
+            3
+        ],
+        [
+            "Canada",
+            2
+        ],
+        [
+            "Australia",
+            2
+        ]
+    ],
+    "high_gpa_students": 7
+}

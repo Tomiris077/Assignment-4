@@ -1,0 +1,11 @@
+student_id,age,gender,country,GPA
+S00001,23,Female,Germany,3.8
+S00002,26,Female,USA,3.4
+S00003,18,Female,Canada,4.0
+S00004,20,Male,Australia,3.7
+S00005,28,Female,Australia,4.0
+S00006,22,Male,USA,3.6
+S00007,24,Female,India,3.9
+S00008,21,Male,Canada,3.2
+S00009,23,Female,India,3.5
+S00010,25,Male,USA,3.8
